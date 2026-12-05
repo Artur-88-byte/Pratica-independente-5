@@ -1,7 +1,3 @@
-"""AULA 5 — Prática independente: arquivos, regex e exceções.
-Cinco cenários do slide 29 de aula-5 (1).pdf.
-Execute: python 04_aula5_arquivos_regex_excecoes.py
-"""
 import csv, json, re
 from pathlib import Path
 from datetime import datetime
